@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+orjson
+slowapi
+uvloop; sys_platform != 'win32'
